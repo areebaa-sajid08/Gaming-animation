@@ -1,0 +1,22 @@
+    body {
+        margin: 0;
+        padding: 0;
+    }
+
+    #game {
+        width: 100%;
+        height: 100vh;
+        background-image: url("https://www.fightersgeneration.com/nx7/game/aof3quixotic-temple2.gif");
+        background-size: cover;
+        position: relative;
+        overflow: hidden;
+    }
+
+    #fighter {
+        width: 200px;
+        height: 40%;
+        position: absolute;
+        bottom: 20px;
+        left: 50px;
+        transition: bottom 0.3s ease, left 0.1s linear;
+    }
